@@ -15,32 +15,40 @@ Obs: até a versão 1.8.1 a SDK suportava Android 4.3 ou superior
 Para configurar Merci-Kit em seu projeto primeiro adicione no root do seu `build.gradle` o 
 repositório que irá permitir o download do mci-kit:
 ```groovy
-maven { url 'https://jitpack.io' } //Permite o funcionamento de algumas dependências do mci-kit
 
-maven { url 'https://dl.bintray.com/merci-app/merci-kit-pernambucanas' }
+repositories {
+    // Repositório do mci-kit no GitHub Packages
+    maven {
+        name = "customer-android"
+        url = uri("https://maven.pkg.github.com/merci-app/customer-android")
+
+        /*
+            É recomendável que as credenciais sejam armazenadas em variáveis de ambiente
+            ou no local.properties
+         */
+        credentials {
+            username = git_user
+            password = git_token
+        }
+    }
+
+    // Permite o funcionamento de algumas dependências do mci-kit
+    maven {
+        url 'https://jitpack.io'
+    }
+}
+
 ```
 
 Em seguida adicione adicione a dependência mci-kit no gradle do seu aplicativo:
 ```groovy
 dependencies {
-    implementation 'kit.merci:mci-kit:1.8.1'
-    implementation 'kit.merci:mci-market-place:1.8.1'
-    implementation 'kit.merci:mci-pay:1.8.1'
-    implementation 'kit.merci:mci-withdraw:1.8.1'
+    implementation 'kit.merci.sdk:mci-kit:1.9.0'
+    implementation 'kit.merci.sdk:mci-market-place:1.9.0'
+    implementation 'kit.merci.sdk:mci-pay:1.9.0'
+    implementation 'kit.merci.sdk:mci-withdraw:1.9.0'
 }
 ```
-
-A partir da versão 1.4.0 foi introduzida a modularização do SDK, por conta disso é possível adicionar
-módulo por necessidade de uso. Por exemplo, caso precise integrar apenas o módulo de Pagar, basta fazer
-o seguinde: 
-
-```groovy
-dependencies {
-    implementation 'kit.merci:mci-kit:1.8.1'
-    implementation 'kit.merci:mci-pay:1.8.1'
-}
-```
-
 Observação: É necessário sempre ter a dependência do mci-kit para que funcione corretamente a base
 do SDK
 
@@ -253,24 +261,5 @@ MerciSDK_TransactionNotification:
     "amount": 123.45,
     "status": "started|canceled|failed|completed"
 }   
-------------------------------------------------------------------------
-```
-
-## Proguard & R8
-Caso seu projeto utilize uma dessas ferramentas de obfuscação será necessário adicionar as seguintes
-regras no seu proguard-rules.pro:
-
-```proguard
-# mci-kit rules
--keep class kit.merci.data.model.** { *; }
--keep class kit.merci.data.network.requests.** { *; }
--keep class kit.merci.data.network.response.** { *; }
--keep class app.merci.merchant.taxis99.data.model.** { *; }
--keep class app.merci.merchant.taxis99.data.network.request.** { *; }
--keep class app.merci.merchant.taxis99.data.network.response.** { *; }
--keep class foundation.merci.external.** { *; }
-```
-
----
 
 [Merci @ 2021](https://merci.com.br)
