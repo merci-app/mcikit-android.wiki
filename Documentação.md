@@ -132,7 +132,7 @@ class SuaClasseClientProvider : ClientProvider() {
 
     /*
         Opcional. Executado quando usuário tentar executar uma transação (compra, saque, etc) e 
-        não houver conta elegível para a completar a operação.
+        não houver conta elegível para completar a operação.
      */
     override fun onNoCustomerAccount(activity: FragmentActivity) { }
     
