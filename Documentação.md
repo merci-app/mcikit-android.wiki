@@ -123,7 +123,6 @@ class SuaClasseClientProvider : ClientProvider() {
         Executado quando usuário clicar no botão de ajuda na função saque
      */
     override fun onWithdrawSupportRequested(activity: FragmentActivity) {
-        TODO("Not yet implemented")
     }
 
     /*
