@@ -98,27 +98,46 @@ Merci.instantiate(
 O parâmetro clientProvider pode ser uma classe sua que herda de `ClienteProvider`, útil para que
 sua app seja notificada sempre que o `mci-kit` necessite solicitar algo, por exemplo:
 ````kotlin
- class SuaClasseClientProvider : ClientProvider() {
+class SuaClasseClientProvider : ClientProvider() {
+
+    /**
+        Sempre que for identificado que o usuáio não esta autenticado iremos
+        notificar o seu app a partir dessa função.
+     **/
+    override fun authenticate() {
+    }
+
+    /**
+        Sempre que o usuário clicar nas ações de Solicitar Suporte dentro do mci-kit iremos  * notificar seu app a partir dessa função
+     **/
+    override fun supportRequested(context: Context) {
+    }
+
+    /**
+        Eventos de Analytics trackeados dentro do SDK serão notificados nessa função de callback
+     **/
+    override fun onEvent(name: String, params: Map<String, Any>) {
+    }
+
+    /*
+        Executado quando usuário clicar no botão de ajuda na função saque
+     */
+    override fun onWithdrawSupportRequested(activity: FragmentActivity) {
+        TODO("Not yet implemented")
+    }
+
+    /*
+        Opcional. Executado quando houver falha de API por motivo de credenciais inválidas.
+     */
+    override fun onUnauthorized(url: String?) { }
+
+    /*
+        Opcional. Executado quando usuário tentar executar uma transação (compra, saque, etc) e 
+        não houver conta elegível para a completar a operação.
+     */
+    override fun onNoCustomerAccount(activity: FragmentActivity) { }
     
-     /**
-     * Sempre que for identificado que o usuáio não esta autenticado iremos
-     * notificar o seu app a partir dessa função.
-     **/
-     override fun authenticate() {
-     }
- 
-     /**
-     * Sempre que o usuário clicar nas ações de Solicitar Suporte dentro do mci-kit iremos  * notificar seu app a partir dessa função
-     **/
-     override fun supportRequested(context: Context) {
-     }
-     
-     /**
-      Eventos de Analytics trackeados dentro do SDK serão notificados nessa função de callback
-     **/
-     override fun onEvent(name: String, params: Map<String, Any>) {
-     }
- } 
+}
 ````
 
 O parâmetro clientSecurityProvider pode ser uma classe sua que herda de `ClientSecurityProvider`, 
