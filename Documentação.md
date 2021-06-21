@@ -138,6 +138,7 @@ class SuaClasseClientProvider : ClientProvider() {
     
 }
 ````
+Implementação dos [Callbacks](Callbacks)
 
 O parâmetro clientSecurityProvider pode ser uma classe sua que herda de `ClientSecurityProvider`, 
 utilizada para que o aplicativo cliente envie o Token de Sessão para validações de segurança:
