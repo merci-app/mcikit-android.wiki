@@ -29,11 +29,6 @@ repositories {
             password = git_token
         }
     }
-
-    // Permite o funcionamento de algumas dependências do mci-kit
-    maven {
-        url 'https://jitpack.io'
-    }
 }
 
 ```
