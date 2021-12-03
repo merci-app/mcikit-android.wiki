@@ -58,9 +58,14 @@ mesmo entre na nossa lista de Whitelist. Para isso é necessário enviar as segu
 ````bash
 keytool -list -v -keystore <KEYSTORE_PATH> -alias <KEYSTORE_ALIAS> -storepass <KEYSTORE_PASS> -keypass <KEYSTORE_PASS>
 ````
+
+- Para acessar a SDK em modo debug, é necessário informar também o SHA-1 da keystore de debug (https://developer.android.com/studio/publish/app-signing#debug-mode)
+````bash
+keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
+````
+
 Observações: 
 - Enviar o SHA-1 sem os separadores ":" Ex.: `ABCDEFGH4E11A09403BDED58E06B141219B0057E`
-- Para acessar a SDK em modo debug, é necessário informar também o SHA-1 da keystore de debug (https://developer.android.com/studio/publish/app-signing#debug-mode)
 
 ## API
 Deverá ser fornecido uma API REST que possua uma rota autenticada para que seja possível realizar a validação do _token_ fornecido pelo aplicativo.
