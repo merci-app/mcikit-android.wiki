@@ -1,6 +1,6 @@
 # Migração do ClientSecurityProvider
 
-A partir da v1.9.3 a interface `ClientSecurityProvider` foi atualizado e passou a contar com duas funções
+A partir da v1.9.3 a interface `ClientSecurityProvider` foi atualizada e passou a contar com duas funções
 * `externalToken`: nesta função deve ser informado o token de sessão gerenciado pelo aplicativo
 * `retryToken`: esta função será executada caso o token de sessão informado em `externalToken` for inválido. Nesta função o aplicativo tem a oportunidade de gerar e retornar um novo token de sessão que seja válido
 
