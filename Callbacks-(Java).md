@@ -1,3 +1,7 @@
+É recomendável que a SDK seja utilizada em **Kotlin**.
+
+No entanto, é possível utilizar a SDK em **Java**, conforme exemplos a seguir.
+
 ##  Authenticate
 
 ```java
