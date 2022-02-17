@@ -87,7 +87,7 @@ RESPONSE CODE: [2XX|4XX]
 ## Inicialização
 
 Observação: os exemplos a seguir ilustram a utilização da SDK utilizando **Kotlin**.
-Caso for necessário executar a SDK em Java, veja [Guia de Utilização em Java](Guia de Utilização em Java).
+Caso for necessário executar a SDK em Java, veja [Guia de utilização em Java](https://github.com/merci-app/mcikit-android/wiki/Guia-de-Utiliza%C3%A7%C3%A3o-em-Java).
 
 A framework deverá ser iniciada no método `onCreate` do seu `Application` :
 
