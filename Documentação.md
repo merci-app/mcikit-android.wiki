@@ -87,7 +87,7 @@ RESPONSE CODE: [2XX|4XX]
 ## Inicialização
 
 Observação: os exemplos a seguir ilustram a utilização da SDK utilizando **Kotlin**.
-Caso for necessário executar a SDK em Java, veja [Guia de Utilização em Java](Callbacks).
+Caso for necessário executar a SDK em Java, veja [Guia de Utilização em Java](Guia de Utilização em Java).
 
 A framework deverá ser iniciada no método `onCreate` do seu `Application` :
 
