@@ -85,6 +85,10 @@ RESPONSE CODE: [2XX|4XX]
 ```
 
 ## Inicialização
+
+Observação: os exemplos a seguir ilustram a utilização da SDK utilizando **Kotlin**.
+Caso for necessário executar a SDK em Java, veja [Guia de Utilização em Java](Callbacks).
+
 A framework deverá ser iniciada no método `onCreate` do seu `Application` :
 
 ```kotlin
@@ -141,8 +145,6 @@ class SuaClasseClientProvider : ClientProvider() {
     
 }
 ````
-Implementação dos [Callbacks](Callbacks)
-
 O parâmetro clientSecurityProvider pode ser uma classe sua que herda de `ClientSecurityProvider`, 
 utilizada para que o aplicativo cliente envie o Token de Sessão para validações de segurança:
 
