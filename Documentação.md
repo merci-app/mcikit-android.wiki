@@ -160,6 +160,8 @@ utilizada para que o aplicativo cliente envie o Token de Sessão para validaçõ
 }
 ````
 
+**Observação:** a partir da versão 1.9.3, o `ClientSecurityProvider` foi reformulado. Clique [aqui](https://github.com/merci-app/mcikit-android/wiki/Migra%C3%A7%C3%A3o-do-ClientSecurityProvider) para mais informações.
+
 ## Autenticação
 
 Para utilizar os recursos da framework é necessário autenticar o usuário como exibido a seguir:
