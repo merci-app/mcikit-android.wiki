@@ -6,21 +6,22 @@ A partir da v1.9.3 a interface `ClientSecurityProvider` foi atualizada e passou 
 
 ## Exemplo
 
-```java
-import org.jetbrains.annotations.NotNull;
-import foundation.merci.external.data.model.MCICallback;
-import kit.merci.provider.ClientSecurityProvider;
+```kotlin
+import foundation.merci.external.data.model.MCICallback
+import kit.merci.provider.ClientSecurityProvider
 
-class SampleSecurityProvider implements ClientSecurityProvider {
-    @Override
-    public void externalToken(@NotNull MCICallback<String> callback) {
-        callback.onSuccess("0123456789");
+class SampleSecurityProvider : ClientSecurityProvider {
+
+    override fun externalToken(callback: MCICallback<String>) {
+        val currentSessionToken = ... // Retrieve current session token
+        callback.onSuccess(currentSessionToken)
     }
 
-    @Override
-    public void retryToken(@NotNull String status, @NotNull MCICallback<String> callback) {
-        callback.onSuccess("0123456789");
+    override fun retryToken(status: String, callback: MCICallback<String>) {
+        val newSessionToken = ... // Generate a new session token
+        callback.onSuccess(newSessionToken)
     }
+
 }
 ```
 
