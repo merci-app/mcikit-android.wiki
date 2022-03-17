@@ -36,10 +36,10 @@ repositories {
 Em seguida adicione adicione a dependência mci-kit no gradle do seu aplicativo:
 ```groovy
 dependencies {
-    implementation 'kit.merci.sdk:mci-kit:1.9.6'
-    implementation 'kit.merci.sdk:mci-market-place:1.9.6'
-    implementation 'kit.merci.sdk:mci-pay:1.9.6'
-    implementation 'kit.merci.sdk:mci-withdraw:1.9.6'
+    implementation 'kit.merci.sdk:mci-kit:1.9.7'
+    implementation 'kit.merci.sdk:mci-market-place:1.9.7'
+    implementation 'kit.merci.sdk:mci-pay:1.9.7'
+    implementation 'kit.merci.sdk:mci-withdraw:1.9.7'
 }
 ```
 Observações: 
