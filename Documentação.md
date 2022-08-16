@@ -232,22 +232,75 @@ override fun onWithdrawSupportRequested(activity: FragmentActivity) {
 
 ## Alterar identidade visual default
 
-O mci-kit permite que o cliente altere a identidade visual dos principais pontos do framework. Para fazer isso
-é necessário definir os seguintes parametros:
+O mci-kit permite que o cliente altere a identidade visual dos principais pontos do framework. 
+Para isso é necessário definir os seguintes parâmetros:
 ````xml
-<item name="homeBackgroundColor" type="color"><!-- Cor de fundo da home --></item>
-<item name="homeTitleColor" type="color"><!-- Cor de texto dos botões de categoria da home --></item>
-<item name="actionTintColor" type="color"><!-- Cor dos botões de ação --></item>
-<item name="actionTextTintColor" type="color"><!-- Cor do texto dos botões de ação --></item>
-<item name="actionBarTintColor" type="color"><!-- Cor dos botões da ActionBar --></item>
-<item name="loadingTintColor" type="color"><!-- Cor do loading --></item>
-<item name="homeImage" type="drawable"><!-- Imagem de logo que será exibida na ToolBar --></item>
-<item name="brandImage" type="drawable"><!-- Imagem que será exibida na transação --></item>
-<item name="clientName" type="string"><!-- Identificação do cliente que irá ser exibido nas UIs onde necessitar exibir o nome do cliente -->
-<item name="mciPayImage" type="drawable"><!-- Imagem exibida na home da feature Pagar. Se não informado, será usada [essa](https://github.com/merci-app/mcikit-android/wiki/Imagens-padr%C3%A3o#imagem-padr%C3%A3o-da-tela-inicial-da-feature-pagar-e-sacar) imagem -->
-</item>
-<item name="mciWithdrawImage" type="drawable"><!-- Imagem exibida na home da feature Sacar. Se não informado, será usada [essa](https://github.com/merci-app/mcikit-android/wiki/Imagens-padr%C3%A3o#imagem-padr%C3%A3o-da-tela-inicial-da-feature-pagar-e-sacar) imagem -->
-</item>
+
+<!-- 
+   Cor de fundo da tela inicial do market place. 
+   Se não informado, será usada a cor azul escuro.
+-->
+<item name="homeBackgroundColor" type="color"></item>
+
+<!-- 
+   Cor de texto dos botões de categoria do market place.
+   Se não informado, será usada a cor branca.
+-->
+<item name="homeTitleColor" type="color"></item>
+
+<!-- 
+   Cor dos botões de ação.
+   Se não informado, será usado a cor coral.
+-->
+<item name="actionTintColor" type="color"></item>
+
+<!-- 
+   Cor do texto dos botões de ação.
+   Se não informado, será usada a cor branca.
+-->
+<item name="actionTextTintColor" type="color"></item>
+
+<!-- 
+   Cor dos botões da toolbar.
+   Se não informado, será usada a cor coral.
+-->
+<item name="actionBarTintColor" type="color"></item>
+
+<!-- 
+  Cor da progress bar (loading). 
+  Se não informada, será usada a cor coral.
+-->
+<item name="loadingTintColor" type="color"></item>
+
+<!-- 
+  Imagem exibida na toolbar do market place. 
+  Se não informado, será exibido um logo da Merci.
+-->
+<item name="homeImage" type="drawable"></item>
+
+<!-- 
+  Imagem exibida ao quando uma transação é concluída com sucesso. 
+  Se não informado, será exibido um logo da Merci.
+-->
+<item name="brandImage" type="drawable"></item>
+
+<!-- 
+  Identificação do cliente/emissor na UI.
+  Se não informado, será usado "MCIKit".
+-->
+<item name="clientName" type="string"></item>
+
+<!-- 
+   Imagem exibida na home da feature Pagar.
+   Se não informado, será usada a imagem: shorturl.at/cfpAO
+-->
+<item name="mciPayImage" type="drawable"></item>
+
+<!-- 
+   Imagem exibida na home da feature Sacar.
+   Se não informado, será usada a imagem: shorturl.at/cfpAO
+-->
+<item name="mciWithdrawImage" type="drawable"></item>
 ````
 ## Analytics
 Eventos trackeados dentro do SDK que serão notificados na função `onEvent` no `ClientProvider`. Os objetos expostos nas notificações serão todos no padrão JSON, permitindo a fácil leitura por qualquer plataforma.
@@ -292,4 +345,4 @@ MerciSDK_TransactionNotification:
     "status": "started|canceled|failed|completed"
 }   
 
-[Merci @ 2021](https://merci.com.br)
+[Merci @ 2022](https://merci.com.br)
