@@ -243,7 +243,11 @@ O mci-kit permite que o cliente altere a identidade visual dos principais pontos
 <item name="loadingTintColor" type="color"><!-- Cor do loading --></item>
 <item name="homeImage" type="drawable"><!-- Imagem de logo que será exibida na ToolBar --></item>
 <item name="brandImage" type="drawable"><!-- Imagem que será exibida na transação --></item>
-<item name="clientName" type="string"><!-- Identificação do cliente que irá ser exibido nas UIs onde necessitar exibir o nome do cliente --></item>
+<item name="clientName" type="string"><!-- Identificação do cliente que irá ser exibido nas UIs onde necessitar exibir o nome do cliente -->
+<item name="mciPayImage" type="drawable"><!-- Imagem exibida na home da feature Pagar. Se não informado, será usada [essa](https://github.com/merci-app/mcikit-android/wiki/Imagens-padr%C3%A3o#imagem-padr%C3%A3o-da-tela-inicial-da-feature-pagar-e-sacar) imagem -->
+</item>
+<item name="mciWithdrawImage" type="drawable"><!-- Imagem exibida na home da feature Sacar. Se não informado, será usada [essa](https://github.com/merci-app/mcikit-android/wiki/Imagens-padr%C3%A3o#imagem-padr%C3%A3o-da-tela-inicial-da-feature-pagar-e-sacar) imagem -->
+</item>
 ````
 ## Analytics
 Eventos trackeados dentro do SDK que serão notificados na função `onEvent` no `ClientProvider`. Os objetos expostos nas notificações serão todos no padrão JSON, permitindo a fácil leitura por qualquer plataforma.
