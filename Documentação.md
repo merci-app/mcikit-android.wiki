@@ -3,7 +3,7 @@
 ## Pré-Requisitos
 ````groovy
 - Android Version: 5.0 ou superior
-- Kotlin: 1.3.31 ou superior
+- Kotlin: 1.5 ou superior
 - Androidx
 - Compatibilidade com Java 8
 ````
