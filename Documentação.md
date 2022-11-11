@@ -53,7 +53,13 @@ Para a utilização do SDK é necessário o envio de algumas informações do ap
 mesmo entre na nossa lista de Whitelist. Para isso é necessário enviar as seguintes informações:
 
 - AppId: O mesmo usado para a PlayStore do. Ex.: `com.android.app.cliente`
-- SHA-1 Keystore: Esse hash deve ser extraído do arquivo de certificado que assina o APK de Release. Para mais detalhes, acesse a [este guia](https://developers.google.com/android/guides/client-auth)
+- SHA-1 Keystore: Esse hash deve ser extraído do arquivo de certificado que assina a APK, seja a keystore de debug/desenvolvimento, seja a keystore de release. Para mais detalhes, acesse a [este guia](https://developers.google.com/android/guides/client-auth)
+
+Notar que aplicativos distribuídos pela Play Store no formato bundle e pelo Firebase (App Distribution) utilizam certificados próprios, sendo necessário informar o SHA-1 destes certificados para o time Dock.
+
+Abaixo o caminho para obter os respectivos SHA-1:
+* App distribuído na Play Store no formato bundle: Play Console > Selecionar o app > App Integrity > App Signing
+* App distribuído no Firebase (App Distribution): Firebase Console > Selecionar o app > App Distribution > Releases > View certificate
 
 Observações: 
 - Enviar o SHA-1 sem os separadores ":" Ex.: `ABCDEFGH4E11A09403BDED58E06B141219B0057E`
