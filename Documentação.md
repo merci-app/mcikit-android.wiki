@@ -8,6 +8,15 @@
 - Compatibilidade com Java 8
 ````
 
+## Credenciais:
+Para instanciar a SDK, são necessárias as credenciais abaixo, que são fornecidas pela Dock:
+- Client-Id
+- Client-Secret
+
+Para baixar as dependências da SDK, são necessárias as credenciais abaixo, que são fornecidas pela Dock:
+- Git-User
+- Git-Token
+
 ## Dependências:
 
 Para configurar Merci-Kit em seu projeto primeiro adicione no root do seu `build.gradle` o 
@@ -25,8 +34,8 @@ repositories {
             ou no local.properties
          */
         credentials {
-            username = git_user
-            password = git_token
+            username = git_user  // Veja o tópico **Credenciais** acima
+            password = git_token // Veja o tópico **Credenciais** acima
         }
     }
 }
