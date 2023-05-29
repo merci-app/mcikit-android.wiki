@@ -9,9 +9,9 @@
 ````
 
 ## Credenciais:
-Para instanciar a SDK, são necessárias as credenciais abaixo, que são fornecidas pela Dock:
-- Client-Id
-- Client-Secret
+A Dock fornece as credenciais `Client-Id` e `Client-Secret`, que são necessárias para instanciar a SDK.
+Para gerar as credenciais, é necessário que envie para o time de setup o **appId** (package name/id) e o **SHA-1**.
+
 
 Para baixar as dependências da SDK, são necessárias as credenciais abaixo, que são fornecidas pela Dock:
 - Git-User
