@@ -19,8 +19,7 @@ Para baixar as dependências da SDK, são necessárias as credenciais abaixo, qu
 
 ## Dependências:
 
-Para configurar Merci-Kit em seu projeto primeiro adicione no root do seu `build.gradle` o 
-repositório que irá permitir o download do mci-kit:
+Para configurar o Merci-Kit em seu projeto, primeiro adicione o repositório maven no `build.gradle` a nível de root/projeto:
 ```groovy
 
 repositories {
